@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useLocation, useNavigate, Link } from 'react-router-dom';
-import { 
-  Sparkles, CheckCircle, ChevronLeft, ChevronRight, ArrowDown, 
+import {
+  Sparkles, CheckCircle, ChevronLeft, ChevronRight, ArrowDown,
   HelpCircle, Star, Send, ShieldCheck, Leaf, Heart, Award, CreditCard, Ship, Play
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -85,13 +85,13 @@ const Home = () => {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState('all'); // 'all', 'new', 'bestseller', 'trending'
-  
+
   // Filter States
   const [sortBy, setSortBy] = useState('newest');
   const [priceRange, setPriceRange] = useState({ min: 0, max: 2000 });
   const [inStockOnly, setInStockOnly] = useState(false);
   const [showFilters, setShowFilters] = useState(false);
-  
+
   // Modals / Overlays
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [isQuickViewOpen, setIsQuickViewOpen] = useState(false);
@@ -113,7 +113,7 @@ const Home = () => {
           const charSum = p.id ? p.id.split('').reduce((sum, ch) => sum + ch.charCodeAt(0), 0) : 0;
           const fallbackRating = parseFloat((4.2 + (charSum % 9) * 0.1).toFixed(1));
           const fallbackReviewsCount = 15 + (charSum % 6);
-          
+
           const seedBestSellers = [
             "seed-prod-2",
             "seed-prod-3",
@@ -123,16 +123,16 @@ const Home = () => {
             "seed-prod-5",
             "seed-prod-38"
           ];
-          
+
           const isBestSellerFallback = p.id && p.id.startsWith('seed-prod-')
             ? seedBestSellers.includes(p.id)
             : (charSum % 4 === 1);
-          
+
           return {
             ...p,
             rating: p.rating !== undefined ? p.rating : fallbackRating,
-            reviewsCount: p.reviewsCount !== undefined 
-              ? p.reviewsCount 
+            reviewsCount: p.reviewsCount !== undefined
+              ? p.reviewsCount
               : (p.reviews ? p.reviews.length : fallbackReviewsCount),
             isBestSeller: p.isBestSeller !== undefined ? p.isBestSeller : isBestSellerFallback,
             isNew: p.isNew !== undefined ? p.isNew : (charSum % 4 === 0)
@@ -155,22 +155,22 @@ const Home = () => {
     const matchArtisan = urlArtisan === 'All' || p.artisanId === urlArtisan;
     const matchStock = inStockOnly ? p.stock_quantity > 0 : true;
     const matchPrice = p.price >= priceRange.min && p.price <= priceRange.max;
-    
-    const matchSearch = urlSearch 
-      ? p.name.toLowerCase().includes(urlSearch.toLowerCase()) || 
-        (p.description || '').toLowerCase().includes(urlSearch.toLowerCase()) ||
-        p.category.toLowerCase().includes(urlSearch.toLowerCase())
+
+    const matchSearch = urlSearch
+      ? p.name.toLowerCase().includes(urlSearch.toLowerCase()) ||
+      (p.description || '').toLowerCase().includes(urlSearch.toLowerCase()) ||
+      p.category.toLowerCase().includes(urlSearch.toLowerCase())
       : true;
 
     const matchTab = activeTab === 'all'
       ? true
       : activeTab === 'new'
-      ? p.isNew
-      : activeTab === 'bestseller'
-      ? p.isBestSeller
-      : activeTab === 'trending'
-      ? p.rating >= 4.7
-      : true;
+        ? p.isNew
+        : activeTab === 'bestseller'
+          ? p.isBestSeller
+          : activeTab === 'trending'
+            ? p.rating >= 4.7
+            : true;
 
     return matchCategory && matchOccasion && matchArtisan && matchStock && matchPrice && matchSearch && matchTab;
   }).sort((a, b) => {
@@ -181,7 +181,7 @@ const Home = () => {
       if (Math.abs(ratingDiff) > 0.01) return ratingDiff;
       return (b.reviewsCount || 0) - (a.reviewsCount || 0);
     }
-    
+
     // Sort logic for specific active tabs
     if (activeTab === 'new') {
       return new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime();
@@ -199,7 +199,7 @@ const Home = () => {
       }
       return (b.reviewsCount || 0) - (a.reviewsCount || 0);
     }
-    
+
     return new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime();
   });
 
@@ -248,14 +248,14 @@ const Home = () => {
 
   return (
     <div className="space-y-16 pb-20 grain-overlay">
-      
+
       {/* 1. HERO SECTION */}
       <section className="relative w-full h-[85vh] md:h-[90vh] flex items-center justify-center overflow-hidden bg-brand-primary/10">
-        
+
         {/* Parallax Background */}
-        <div 
+        <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40 dark:opacity-20 scale-105"
-          style={{ 
+          style={{
             backgroundImage: "url('/intro-bg.jpg.jpeg')",
             transform: 'translateZ(0)'
           }}
@@ -275,8 +275,8 @@ const Home = () => {
             <Sparkles size={12} />
             <span>Luxury Handcrafted Heritage</span>
           </motion.div>
-          
-          <motion.h2 
+
+          <motion.h2
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
@@ -285,7 +285,7 @@ const Home = () => {
             Authentic Indian Craftsmanship
           </motion.h2>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
@@ -332,11 +332,10 @@ const Home = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: idx * 0.05 }}
                 onClick={() => handleCategoryClick(cat.name)}
-                className={`p-5 rounded-2xl flex flex-col items-center justify-center text-center space-y-2.5 border transition-all duration-300 ${
-                  isActive 
-                    ? 'bg-brand-primary border-brand-primary text-white shadow-premium' 
+                className={`p-5 rounded-2xl flex flex-col items-center justify-center text-center space-y-2.5 border transition-all duration-300 ${isActive
+                    ? 'bg-brand-primary border-brand-primary text-white shadow-premium'
                     : 'bg-white dark:bg-brand-darkCard border-brand-primary/5 dark:border-brand-darkBorder hover:border-brand-primary text-brand-text dark:text-brand-darkText hover:shadow'
-                }`}
+                  }`}
               >
                 <span className="text-2xl">{cat.icon}</span>
                 <div>
@@ -353,12 +352,12 @@ const Home = () => {
 
       {/* 3. FEATURED PRODUCTS GRID */}
       <section ref={productGridRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 scroll-mt-24">
-        
+
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-brand-primary/10 dark:border-brand-darkBorder pb-4">
           <div className="space-y-1.5">
             <h3 className="text-3xl font-serif font-bold text-brand-primary dark:text-brand-secondary">
-              Our Craft Catalog
+              Our Craft Catalogs
             </h3>
             <p className="text-xs text-brand-muted dark:text-gray-400">
               {filteredProducts.length} unique masterpieces found
@@ -375,11 +374,10 @@ const Home = () => {
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`px-4 py-2 rounded-lg text-xs font-bold transition-all whitespace-nowrap ${
-                  activeTab === tab.id 
-                    ? 'bg-brand-primary/10 dark:bg-brand-primary/30 text-brand-primary dark:text-brand-secondary' 
+                className={`px-4 py-2 rounded-lg text-xs font-bold transition-all whitespace-nowrap ${activeTab === tab.id
+                    ? 'bg-brand-primary/10 dark:bg-brand-primary/30 text-brand-primary dark:text-brand-secondary'
                     : 'text-brand-muted hover:text-brand-primary dark:text-gray-400 dark:hover:text-brand-secondary'
-                }`}
+                  }`}
               >
                 {tab.label}
               </button>
@@ -387,11 +385,10 @@ const Home = () => {
 
             <button
               onClick={() => setShowFilters(!showFilters)}
-              className={`ml-2 px-4 py-2 border rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all ${
-                showFilters 
-                  ? 'border-brand-primary bg-brand-primary text-white' 
+              className={`ml-2 px-4 py-2 border rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all ${showFilters
+                  ? 'border-brand-primary bg-brand-primary text-white'
                   : 'border-brand-primary/20 dark:border-brand-darkBorder text-brand-primary dark:text-brand-secondary hover:bg-brand-primary/5'
-              }`}
+                }`}
             >
               <span>Filters</span>
               <span className="text-[10px]">{(inStockOnly || sortBy !== 'newest' || priceRange.min > 0 || priceRange.max < 2000) ? '●' : ''}</span>
@@ -411,8 +408,8 @@ const Home = () => {
               {/* Sorting */}
               <div className="space-y-2">
                 <label className="font-bold text-brand-primary dark:text-brand-secondary">Sort Results:</label>
-                <select 
-                  value={sortBy} 
+                <select
+                  value={sortBy}
                   onChange={(e) => setSortBy(e.target.value)}
                   className="w-full bg-brand-bg dark:bg-brand-darkBg p-2.5 rounded-lg border border-brand-primary/10 dark:border-brand-darkBorder focus:border-brand-primary"
                 >
@@ -491,7 +488,7 @@ const Home = () => {
                 Artisan ID: {urlArtisan}
               </span>
             )}
-            <button 
+            <button
               onClick={clearAllFilters}
               className="text-brand-secondary hover:underline font-bold text-xs ml-1"
             >
@@ -528,9 +525,9 @@ const Home = () => {
             </div>
           ) : (
             filteredProducts.map(p => (
-              <ProductCard 
-                key={p.id} 
-                product={p} 
+              <ProductCard
+                key={p.id}
+                product={p}
                 onQuickView={handleQuickView}
               />
             ))
@@ -605,9 +602,9 @@ const Home = () => {
 
             {/* Profile info */}
             <div className="flex items-center justify-center gap-3 mt-4">
-              <img 
-                src={TESTIMONIALS[testimonialIdx].avatar} 
-                alt={TESTIMONIALS[testimonialIdx].name} 
+              <img
+                src={TESTIMONIALS[testimonialIdx].avatar}
+                alt={TESTIMONIALS[testimonialIdx].name}
                 className="w-10 h-10 rounded-full object-cover border border-brand-primary/10 shadow-sm"
               />
               <div className="text-left text-xs">
@@ -659,8 +656,8 @@ const Home = () => {
           {FAQ.map((item, idx) => {
             const isOpen = faqOpenIdx === idx;
             return (
-              <div 
-                key={idx} 
+              <div
+                key={idx}
                 className="bg-white dark:bg-brand-darkCard border border-brand-primary/5 dark:border-brand-darkBorder rounded-xl overflow-hidden transition-all duration-300"
               >
                 <button
@@ -695,7 +692,7 @@ const Home = () => {
       {/* 12. RICH FOOTER */}
       <footer className="border-t border-brand-primary/10 dark:border-brand-darkBorder pt-12 text-brand-text dark:text-brand-darkText bg-brand-bg dark:bg-brand-darkCard">
         <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-20 lg:gap-32 text-xs">
-          
+
           {/* Brand Info */}
           <div className="space-y-4">
             <h4 className="font-serif font-bold text-base text-brand-primary dark:text-brand-secondary">
@@ -761,16 +758,16 @@ const Home = () => {
       </footer>
 
       {/* Global Quick View Modal */}
-      <QuickViewModal 
-        product={selectedProduct} 
-        isOpen={isQuickViewOpen} 
-        onClose={() => { setSelectedProduct(null); setIsQuickViewOpen(false); }} 
+      <QuickViewModal
+        product={selectedProduct}
+        isOpen={isQuickViewOpen}
+        onClose={() => { setSelectedProduct(null); setIsQuickViewOpen(false); }}
       />
 
       {/* Lightbox / Video Modal */}
       {lightboxImage && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-sm">
-          <button 
+          <button
             onClick={() => setLightboxImage(null)}
             className="absolute top-6 right-6 p-2 rounded-full bg-white/10 text-white hover:bg-white/20 transition-all"
             aria-label="Close lightbox"
