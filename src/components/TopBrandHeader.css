@@ -1,0 +1,26 @@
+.top-brand-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: transparent;
+  pointer-events: none;
+  overflow: hidden;
+  border-bottom: 1.5px solid rgba(192, 86, 33, 0.04);
+}
+
+.top-brand-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+  color: var(--primary);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 12px rgba(192, 86, 33, 0.12);
+}
+
+@media (max-width: 768px) {
+  .top-brand-header {
+    border-bottom: none;
+  }
+}
