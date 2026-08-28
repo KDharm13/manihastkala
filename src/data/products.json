@@ -1,0 +1,343 @@
+[
+  {
+    "id": "seed-prod-1",
+    "name": "Royal Silk Thread Bangle Set",
+    "description": "A gorgeous set of 12 silk thread bangles wrapped by hand and decorated with sparkling stone chains. Perfect for festivals and weddings.",
+    "category": "Bangles",
+    "price": 499,
+    "stock_quantity": 20,
+    "images": [
+      "/images/bangles_1.jpg",
+      "/images/bangles_2.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      { "name": "Meera R.", "rating": 5, "comment": "Absolutely beautiful bangles! They match my saree perfectly. Very premium quality.", "date": "2026-07-20" },
+      { "name": "Pooja S.", "rating": 4, "comment": "Very elegant. The stone work is very neat.", "date": "2026-07-15" }
+    ],
+    "artisanId": "artisan-1",
+    "materials": ["Premium Silk Thread", "Metal Base", "Stone Chains", "Zari Embroidery"],
+    "care_instructions": "Avoid exposure to water, perfume, and direct heat. Store in an airtight plastic pouch when not in use.",
+    "occasion": "Festive & Wedding",
+    "isNew": true,
+    "isBestSeller": false,
+    "discount": 10,
+    "frequently_bought_together": ["seed-prod-4", "seed-prod-36"]
+  },
+  {
+    "id": "seed-prod-2",
+    "name": "Classic Glass Chooriyan",
+    "description": "Handcrafted traditional Indian glass bangles in vibrant colors with intricate gold glitter details. Set of 24.",
+    "category": "Bangles",
+    "price": 249,
+    "stock_quantity": 35,
+    "images": [
+      "/images/bangles_3.jpg"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      { "name": "Rina P.", "rating": 5, "comment": "Vibrant colors! Highly recommended for festive wear.", "date": "2026-07-10" }
+    ],
+    "artisanId": "artisan-2",
+    "materials": ["Fine Fused Glass", "Gold Gliter", "Organic Pigments"],
+    "care_instructions": "Highly fragile. Handle with care. Wipe gently with a soft dry cloth.",
+    "occasion": "Daily Wear & Festive",
+    "isNew": false,
+    "isBestSeller": true,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-1"]
+  },
+  {
+    "id": "seed-prod-3",
+    "name": "Bridal Kundan Kamarbandh",
+    "description": "Elegant waist belt featuring traditional Kundan stonework and pearls. A premium accessory designed to elevate bridal and ethnic wear.",
+    "category": "Waist Belt",
+    "price": 1599,
+    "stock_quantity": 8,
+    "images": [
+      "/images/waist_belt_1.jpg"
+    ],
+    "rating": 4.9,
+    "reviews": [
+      { "name": "Aishwarya K.", "rating": 5, "comment": "Breathtaking piece! It made my wedding outfit look so grand. Worth every rupee.", "date": "2026-07-22" }
+    ],
+    "artisanId": "artisan-2",
+    "materials": ["Kundan Stones", "Brass Core", "Freshwater Pearls", "24k Gold Plating"],
+    "care_instructions": "Keep away from perfumes, hairsprays, and moisture. Store in a velvet lined jewelry box.",
+    "occasion": "Wedding & Bridal",
+    "isNew": false,
+    "isBestSeller": true,
+    "discount": 15,
+    "frequently_bought_together": ["seed-prod-5", "seed-prod-37"]
+  },
+  {
+    "id": "seed-prod-12",
+    "name": "Navratri Special Waist Belt - Style A",
+    "description": "Traditional handcrafted waist belt featuring colorful circular mirror details and red tassels. Lovingly made for Navratri and festive celebrations.",
+    "category": "Waist Belt",
+    "price": 1499,
+    "stock_quantity": 20,
+    "images": [
+      "/images/waist_belt_2.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      { "name": "Vidhi J.", "rating": 5, "comment": "Fabulous waist belt! The mirror work is spectacular for Garba nights.", "date": "2026-07-28" }
+    ],
+    "artisanId": "artisan-1",
+    "materials": ["Embroidered Cotton Canvas", "Circular Glass Mirrors", "Woolen Tassels"],
+    "care_instructions": "Dry clean only. Store in a moisture-free cover.",
+    "occasion": "Navratri & Garba",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 5,
+    "frequently_bought_together": ["seed-prod-17", "seed-prod-31"]
+  },
+  {
+    "id": "seed-prod-13",
+    "name": "Navratri Special Waist Belt - Style B",
+    "description": "Traditional handcrafted waist belt featuring colorful circular and heart-shaped mirror details and blue tassels. Lovingly made for Navratri and festive celebrations.",
+    "category": "Waist Belt",
+    "price": 1499,
+    "stock_quantity": 20,
+    "images": [
+      "/images/waist_belt_3.jpg"
+    ],
+    "rating": 4.6,
+    "reviews": [],
+    "artisanId": "artisan-1",
+    "materials": ["Embroidered Cotton Canvas", "Circular & Heart Mirrors", "Silk Tassels"],
+    "care_instructions": "Dry clean only. Store in a dark dry box.",
+    "occasion": "Navratri & Garba",
+    "isNew": false,
+    "isBestSeller": false,
+    "discount": 5,
+    "frequently_bought_together": ["seed-prod-18", "seed-prod-33"]
+  },
+  {
+    "id": "seed-prod-14",
+    "name": "Navratri Special Waist Belt - Style C",
+    "description": "Traditional handcrafted waist belt featuring beautiful pink thread work and hanging sea shell details. Lovingly made for Navratri and festive celebrations.",
+    "category": "Waist Belt",
+    "price": 1499,
+    "stock_quantity": 20,
+    "images": [
+      "/images/waist_belt_4.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": [],
+    "artisanId": "artisan-1",
+    "materials": ["Cotton Webbing", "Pink Thread Work", "Natural Cowrie Shells"],
+    "care_instructions": "Wipe with a damp cloth if needed. Air dry fully.",
+    "occasion": "Navratri & Garba",
+    "isNew": false,
+    "isBestSeller": false,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-19", "seed-prod-31"]
+  },
+  {
+    "id": "seed-prod-17",
+    "name": "Handcrafted Festive Necklace - Style A",
+    "description": "Traditional handcrafted necklace featuring detailed red embroidery, mirrors, and beads. A perfect statement piece for festive matching.",
+    "category": "Jewellery",
+    "price": 500,
+    "stock_quantity": 15,
+    "images": [
+      "/images/necklace_1.jpg"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      { "name": "Kritika M.", "rating": 4, "comment": "Beautiful threadwork. Pairs very well with traditional Kurtis.", "date": "2026-06-18" }
+    ],
+    "artisanId": "artisan-1",
+    "materials": ["Embroidered Fabric Disc", "Beads", "Adjustable Thread Cord"],
+    "care_instructions": "Keep in a dry container. Clean with soft dry brush.",
+    "occasion": "Festive & Casual",
+    "isNew": true,
+    "isBestSeller": false,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-31", "seed-prod-36"]
+  },
+  {
+    "id": "seed-prod-22",
+    "name": "Handcrafted Crochet Sunflower Keychain",
+    "description": "Adorable handcrafted crochet sunflower keychain. Lovingly knitted with high-quality soft cotton yarn, perfect accessory for your bags, backpacks, or keys.",
+    "category": "Keychain",
+    "price": 149,
+    "stock_quantity": 25,
+    "images": [
+      "/images/keychain_1.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      { "name": "Ananya V.", "rating": 5, "comment": "Super cute! Very neat knitting. I use it on my backpack.", "date": "2026-07-02" }
+    ],
+    "artisanId": "artisan-3",
+    "materials": ["Premium Cotton Yarn", "Metal Ring clasp", "Polyester Fiberfill"],
+    "care_instructions": "Gentle hand wash in cold water using mild soap. Air dry in shade.",
+    "occasion": "Daily Use & Gifting",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-23", "seed-prod-25"]
+  },
+  {
+    "id": "seed-prod-26",
+    "name": "Handcrafted Crochet Flower Bouquet",
+    "description": "Traditional handcrafted crochet flower bouquet. Lovingly knitted with high-quality soft cotton yarn, adding a beautiful handmade touch to your home decor.",
+    "category": "Flowers",
+    "price": 649,
+    "stock_quantity": 5,
+    "images": [
+      "/images/flower_1.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      { "name": "Sneha G.", "rating": 5, "comment": "Never fades! A wonderful eco-friendly alternative to real flowers. The vase looks lively.", "date": "2026-07-14" }
+    ],
+    "artisanId": "artisan-3",
+    "materials": ["Cotton Crochet Yarn", "Florist Wire Stems", "Eco Wrapping Paper"],
+    "care_instructions": "Dust lightly. Do not wash with harsh chemicals.",
+    "occasion": "Home Decor & Gifting",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 10,
+    "frequently_bought_together": ["seed-prod-38", "seed-prod-22"]
+  },
+  {
+    "id": "seed-prod-31",
+    "name": "Beads Bangles - Style A",
+    "description": "Beautiful handcrafted red thread bangles featuring colorful beads, embroidery, and cowrie shells. Perfect for traditional celebrations and garba nights.",
+    "category": "Bangles",
+    "price": 249,
+    "stock_quantity": 30,
+    "images": [
+      "/images/bangles_4.jpg"
+    ],
+    "rating": 4.5,
+    "reviews": [],
+    "artisanId": "artisan-1",
+    "materials": ["Thread Wrapped Acrylic Core", "Glass Beads", "Cowrie Shells"],
+    "care_instructions": "Store in a separate box to prevent shell breakage.",
+    "occasion": "Festive & Garba",
+    "isNew": false,
+    "isBestSeller": false,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-12", "seed-prod-17"]
+  },
+  {
+    "id": "seed-prod-4",
+    "name": "Hand-painted Terracotta Necklace Set",
+    "description": "An eco-friendly jewellery set sculpted from natural clay, baked, and detailed with hand-painted organic colors. Includes adjustable necklace and matching earrings.",
+    "category": "Jewellery",
+    "price": 899,
+    "stock_quantity": 12,
+    "images": [
+      "/images/necklace_2.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      { "name": "Tanvi S.", "rating": 5, "comment": "Beautiful earth colors! Very light to wear.", "date": "2026-05-10" }
+    ],
+    "artisanId": "artisan-1",
+    "materials": ["River Silt Terracotta Clay", "Organic Paints", "Cotton Cord"],
+    "care_instructions": "Avoid heavy drops and water submersion. Wipe with dry cotton cloth.",
+    "occasion": "Festive & Ethno-Modern",
+    "isNew": false,
+    "isBestSeller": true,
+    "discount": 5,
+    "frequently_bought_together": ["seed-prod-1", "seed-prod-5"]
+  },
+  {
+    "id": "seed-prod-5",
+    "name": "Ethnic Kundan Jhumka Earrings",
+    "description": "Stunning gold-plated drop earrings detailed with traditional Kundan stones and tiny white pearl beads. Lightweight and elegant.",
+    "category": "Jewellery",
+    "price": 399,
+    "stock_quantity": 45,
+    "images": [
+      "/images/earring_1.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      { "name": "Pooja D.", "rating": 4, "comment": "Gorgeous jhumkas, not heavy at all. Love the pearl hangings.", "date": "2026-06-25" }
+    ],
+    "artisanId": "artisan-2",
+    "materials": ["Kundan Faux Gemstones", "Brass Alloy base", "Pearls", "Gold Polish"],
+    "care_instructions": "Wipe clean after use. Store in airtight container. Keep away from water.",
+    "occasion": "Wedding & Festive",
+    "isNew": false,
+    "isBestSeller": true,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-3", "seed-prod-36"]
+  },
+  {
+    "id": "seed-prod-36",
+    "name": "Handcrafted Festive Earring - Style A",
+    "description": "Handcrafted festive earring featuring a black fabric circular base with vibrant red and gold floral embroidery, finished with hanging silver ghungroo beads.",
+    "category": "Jewellery",
+    "price": 149,
+    "stock_quantity": 15,
+    "images": [
+      "/images/earring_2.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      { "name": "Preeti S.", "rating": 5, "comment": "Ghungroo sounds beautiful and they are very lightweight.", "date": "2026-07-16" }
+    ],
+    "artisanId": "artisan-1",
+    "materials": ["Embroidered Cotton Fabric", "Alloy Ghungroo Beads", "Steel hooks"],
+    "care_instructions": "Store in zip pouch. Keep dry.",
+    "occasion": "Festive & Garba",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 0,
+    "frequently_bought_together": ["seed-prod-17", "seed-prod-4"]
+  },
+  {
+    "id": "seed-prod-38",
+    "name": "Handcrafted Crochet Hanuman Idol",
+    "description": "A beautifully handcrafted crochet Hanuman idol, lovingly knitted with premium threads. Features Hanumanji holding his mace (Gada), perfect for home altars, car dashboards, or gifting.",
+    "category": "Idol",
+    "price": 799,
+    "stock_quantity": 3,
+    "images": [
+      "/images/idol_1.jpg"
+    ],
+    "rating": 4.9,
+    "reviews": [
+      { "name": "Vikram R.", "rating": 5, "comment": "Masterpiece! The Gada details and face are so beautifully defined. Bought it for my car dashboard.", "date": "2026-07-25" }
+    ],
+    "artisanId": "artisan-3",
+    "materials": ["Soft Combed Cotton Yarn", "Fiberfill stuffing", "Acrylic beads"],
+    "care_instructions": "Spot clean only using soft wet tissue.",
+    "occasion": "Home Altar & Car Decor",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 5,
+    "frequently_bought_together": ["seed-prod-39", "seed-prod-40"]
+  },
+  {
+    "id": "seed-prod-39",
+    "name": "Handcrafted Crochet Ganesha Idol",
+    "description": "An adorable handcrafted crochet Ganesha idol sitting gracefully on a decorative base. Detailed with custom ornaments and crown, ideal for home temples and auspicious occasions.",
+    "category": "Idol",
+    "price": 799,
+    "stock_quantity": 3,
+    "images": [
+      "/images/idol_2.jpg"
+    ],
+    "rating": 4.9,
+    "reviews": [
+      { "name": "Shalini K.", "rating": 5, "comment": "He sits on our puja stand. Highly aesthetic, very neat work.", "date": "2026-07-27" }
+    ],
+    "artisanId": "artisan-3",
+    "materials": ["Combed Cotton Yarn", "Polyester Stuffing", "Metallic threads"],
+    "care_instructions": "Wipe with dry clean cloth.",
+    "occasion": "Pooja & Gifting",
+    "isNew": true,
+    "isBestSeller": true,
+    "discount": 5,
+    "frequently_bought_together": ["seed-prod-38", "seed-prod-40"]
+  }
+]

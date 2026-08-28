@@ -130,8 +130,12 @@ const ProductCard = ({ product, onQuickView }) => {
         className="relative aspect-[4/5] bg-brand-bg/50 dark:bg-black/10 overflow-hidden cursor-pointer"
       >
         <img 
-          src={images && images.length > 0 ? images[0] : 'https://placehold.co/400&text=Handcraft'} 
+          src={images && images.length > 0 ? images[0] : '/images/bangles_1.jpg'} 
           alt={name} 
+          onError={(e) => {
+            e.target.onerror = null;
+            e.target.src = '/images/bangles_1.jpg';
+          }}
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" 
           loading="lazy"
         />

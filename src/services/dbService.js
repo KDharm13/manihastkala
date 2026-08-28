@@ -151,7 +151,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Bangles",
     price: 499,
     stock_quantity: 20,
-    images: ["https://images.pexels.com/photos/12316499/pexels-photo-12316499.jpeg?auto=compress&cs=tinysrgb&w=600", "https://images.pexels.com/photos/10475794/pexels-photo-10475794.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/bangles_1.jpg", "/images/bangles_2.jpg"],
     rating: 4.8,
     reviews: [
       { name: "Meera R.", rating: 5, comment: "Absolutely beautiful bangles! They match my saree perfectly. Very premium quality.", date: "2026-07-20" },
@@ -174,7 +174,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Bangles",
     price: 249,
     stock_quantity: 35,
-    images: ["https://images.pexels.com/photos/10475794/pexels-photo-10475794.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/bangles_3.jpg", "/images/bangles_5.jpg"],
     rating: 4.5,
     reviews: [
       { name: "Rina P.", rating: 5, comment: "Vibrant colors! Highly recommended for festive wear.", date: "2026-07-10" }
@@ -196,7 +196,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Waist Belt",
     price: 1599,
     stock_quantity: 8,
-    images: ["https://images.pexels.com/photos/14530087/pexels-photo-14530087.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/waist_belt_1.jpg", "/images/waist_belt_5.jpg"],
     rating: 4.9,
     reviews: [
       { name: "Aishwarya K.", rating: 5, comment: "Breathtaking piece! It made my wedding outfit look so grand. Worth every rupee.", date: "2026-07-22" }
@@ -218,7 +218,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Waist Belt",
     price: 1499,
     stock_quantity: 20,
-    images: ["https://images.pexels.com/photos/12316499/pexels-photo-12316499.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/waist_belt_2.jpg"],
     rating: 4.7,
     reviews: [
       { name: "Vidhi J.", rating: 5, comment: "Fabulous waist belt! The mirror work is spectacular for Garba nights.", date: "2026-07-28" }
@@ -240,7 +240,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Waist Belt",
     price: 1499,
     stock_quantity: 20,
-    images: ["https://images.pexels.com/photos/12316499/pexels-photo-12316499.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/waist_belt_3.jpg"],
     rating: 4.6,
     reviews: [],
     artisanId: "artisan-1",
@@ -260,7 +260,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Waist Belt",
     price: 1499,
     stock_quantity: 20,
-    images: ["https://images.pexels.com/photos/12316499/pexels-photo-12316499.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/waist_belt_4.jpg"],
     rating: 4.8,
     reviews: [],
     artisanId: "artisan-1",
@@ -280,7 +280,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Jewellery",
     price: 500,
     stock_quantity: 15,
-    images: ["https://images.pexels.com/photos/11915353/pexels-photo-11915353.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/necklace_1.jpg", "/images/necklace_5.jpg"],
     rating: 4.6,
     reviews: [
       { name: "Kritika M.", rating: 4, comment: "Beautiful threadwork. Pairs very well with traditional Kurtis.", date: "2026-06-18" }
@@ -302,7 +302,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Keychain",
     price: 149,
     stock_quantity: 25,
-    images: ["https://images.pexels.com/photos/8490219/pexels-photo-8490219.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/keychain_1.jpg", "/images/keychain_2.jpg"],
     rating: 4.8,
     reviews: [
       { name: "Ananya V.", rating: 5, comment: "Super cute! Very neat knitting. I use it on my backpack.", date: "2026-07-02" }
@@ -324,7 +324,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Flowers",
     price: 649,
     stock_quantity: 5,
-    images: ["https://images.pexels.com/photos/931166/pexels-photo-931166.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/flower_1.jpg", "/images/flower_2.jpg"],
     rating: 4.7,
     reviews: [
       { name: "Sneha G.", rating: 5, comment: "Never fades! A wonderful eco-friendly alternative to real flowers. The vase looks lively.", date: "2026-07-14" }
@@ -346,7 +346,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Bangles",
     price: 249,
     stock_quantity: 30,
-    images: ["https://images.pexels.com/photos/10475794/pexels-photo-10475794.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/bangles_4.jpg"],
     rating: 4.5,
     reviews: [],
     artisanId: "artisan-1",
@@ -366,7 +366,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Jewellery",
     price: 899,
     stock_quantity: 12,
-    images: ["https://images.pexels.com/photos/11915353/pexels-photo-11915353.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/necklace_2.jpg", "/images/necklace_3.jpg", "/images/necklace_4.jpg"],
     rating: 4.8,
     reviews: [
       { name: "Tanvi S.", rating: 5, comment: "Beautiful earth colors! Very light to wear.", date: "2026-05-10" }
@@ -388,7 +388,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Jewellery",
     price: 399,
     stock_quantity: 45,
-    images: ["https://images.pexels.com/photos/17581177/pexels-photo-17581177/free-photo-of-close-up-of-indian-traditional-bridal-gold-jewelry.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/earring_1.jpg"],
     rating: 4.7,
     reviews: [
       { name: "Pooja D.", rating: 4, comment: "Gorgeous jhumkas, not heavy at all. Love the pearl hangings.", date: "2026-06-25" }
@@ -410,7 +410,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Toys",
     price: 599,
     stock_quantity: 15,
-    images: ["https://images.pexels.com/photos/10543666/pexels-photo-10543666.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/keychain_3.jpg", "/images/keychain_4.jpg"],
     rating: 4.9,
     reviews: [
       { name: "Kabir N.", rating: 5, comment: "My kids love these puppets! Very traditional and detailed outfits.", date: "2026-07-04" }
@@ -432,7 +432,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Toys",
     price: 299,
     stock_quantity: 18,
-    images: ["https://images.pexels.com/photos/6152263/pexels-photo-6152263.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/flower_3.jpg"],
     rating: 4.6,
     reviews: [],
     artisanId: "artisan-2",
@@ -452,7 +452,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Flowers",
     price: 180,
     stock_quantity: 50,
-    images: ["https://images.pexels.com/photos/931166/pexels-photo-931166.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/flower_4.jpg", "/images/flower_5.jpg"],
     rating: 4.4,
     reviews: [
       { name: "Anita V.", rating: 4, comment: "Really nice strings. They instantly brighten up the room.", date: "2026-07-11" }
@@ -474,7 +474,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Jewellery",
     price: 149,
     stock_quantity: 15,
-    images: ["https://images.pexels.com/photos/17581177/pexels-photo-17581177/free-photo-of-close-up-of-indian-traditional-bridal-gold-jewelry.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/earring_2.jpg"],
     rating: 4.8,
     reviews: [
       { name: "Preeti S.", rating: 5, comment: "Ghungroo sounds beautiful and they are very lightweight.", date: "2026-07-16" }
@@ -496,7 +496,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Idol",
     price: 799,
     stock_quantity: 3,
-    images: ["https://images.pexels.com/photos/931166/pexels-photo-931166.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/idol_1.jpg", "/images/idol_3.jpg"],
     rating: 4.9,
     reviews: [
       { name: "Vikram R.", rating: 5, comment: "Masterpiece! The Gada details and face are so beautifully defined. Bought it for my car dashboard.", date: "2026-07-25" }
@@ -518,7 +518,7 @@ const SEED_PRODUCTS_RAW = [
     category: "Idol",
     price: 799,
     stock_quantity: 3,
-    images: ["https://images.pexels.com/photos/931166/pexels-photo-931166.jpeg?auto=compress&cs=tinysrgb&w=600"],
+    images: ["/images/idol_2.jpg"],
     rating: 4.9,
     reviews: [
       { name: "Shalini K.", rating: 5, comment: "He sits on our puja stand. Highly aesthetic, very neat work.", date: "2026-07-27" }
@@ -570,7 +570,7 @@ const SEED_ORDERS = [
         category: "Bangles",
         price: 499,
         quantity: 2,
-        images: ["https://images.pexels.com/photos/12316499/pexels-photo-12316499.jpeg?auto=compress&cs=tinysrgb&w=600"]
+        images: ["/images/bangles_1.jpg"]
       }
     ],
     customer_details: {
@@ -596,7 +596,7 @@ const SEED_ORDERS = [
         category: "Waist Belt",
         price: 1599,
         quantity: 1,
-        images: ["https://images.pexels.com/photos/14530087/pexels-photo-14530087.jpeg?auto=compress&cs=tinysrgb&w=600"]
+        images: ["/images/waist_belt_1.jpg"]
       }
     ],
     customer_details: {
@@ -622,7 +622,7 @@ const SEED_ORDERS = [
         category: "Jewellery",
         price: 399,
         quantity: 2,
-        images: ["https://images.pexels.com/photos/17581177/pexels-photo-17581177/free-photo-of-close-up-of-indian-traditional-bridal-gold-jewelry.jpeg?auto=compress&cs=tinysrgb&w=600"]
+        images: ["/images/earring_1.jpg"]
       }
     ],
     customer_details: {
@@ -666,8 +666,9 @@ const getLocalData = (key, defaultVal) => {
     return defaultVal;
   }
   const parsed = JSON.parse(val);
-  // Auto-sync local storage catalog if default seeded count changes
-  if (key === 'mani_products_v3' && parsed.length !== defaultVal.length) {
+  // Auto-sync local storage catalog if default seeded count changes or if any seed product still has old pexels image URL
+  const hasOldPexelsImages = parsed.some(p => p.images && p.images.some(img => typeof img === 'string' && img.includes('pexels.com')));
+  if (key === 'mani_products_v4' && (parsed.length !== defaultVal.length || hasOldPexelsImages)) {
     localStorage.setItem(key, JSON.stringify(defaultVal));
     return defaultVal;
   }
@@ -678,32 +679,82 @@ const setLocalData = (key, data) => {
   localStorage.setItem(key, JSON.stringify(data));
 };
 
+const LOCAL_IMAGE_MAP = {
+  "seed-prod-1": ["/images/bangles_1.jpg", "/images/bangles_2.jpg"],
+  "seed-prod-2": ["/images/bangles_3.jpg", "/images/bangles_5.jpg"],
+  "seed-prod-3": ["/images/waist_belt_1.jpg", "/images/waist_belt_5.jpg"],
+  "seed-prod-12": ["/images/waist_belt_2.jpg"],
+  "seed-prod-13": ["/images/waist_belt_3.jpg"],
+  "seed-prod-14": ["/images/waist_belt_4.jpg"],
+  "seed-prod-17": ["/images/necklace_1.jpg", "/images/necklace_5.jpg"],
+  "seed-prod-22": ["/images/keychain_1.jpg", "/images/keychain_2.jpg"],
+  "seed-prod-26": ["/images/flower_1.jpg", "/images/flower_2.jpg"],
+  "seed-prod-31": ["/images/bangles_4.jpg"],
+  "seed-prod-4": ["/images/necklace_2.jpg", "/images/necklace_3.jpg", "/images/necklace_4.jpg"],
+  "seed-prod-5": ["/images/earring_1.jpg"],
+  "seed-prod-36": ["/images/earring_2.jpg"],
+  "seed-prod-6": ["/images/keychain_3.jpg", "/images/keychain_4.jpg"],
+  "seed-prod-7": ["/images/flower_3.jpg"],
+  "seed-prod-8": ["/images/flower_4.jpg", "/images/flower_5.jpg"],
+  "seed-prod-38": ["/images/idol_1.jpg", "/images/idol_3.jpg"],
+  "seed-prod-39": ["/images/idol_2.jpg"]
+};
+
+const CATEGORY_IMAGE_MAP = {
+  "bangles": "/images/bangles_1.jpg",
+  "waist belt": "/images/waist_belt_1.jpg",
+  "jewellery": "/images/necklace_1.jpg",
+  "keychain": "/images/keychain_1.jpg",
+  "flowers": "/images/flower_1.jpg",
+  "toys": "/images/keychain_3.jpg",
+  "idol": "/images/idol_1.jpg"
+};
+
+export const normalizeProduct = (prod) => {
+  if (!prod) return prod;
+  if (LOCAL_IMAGE_MAP[prod.id]) {
+    return { ...prod, images: LOCAL_IMAGE_MAP[prod.id] };
+  }
+  if (prod.images && prod.images.some(img => typeof img === 'string' && img.includes('pexels.com'))) {
+    const catKey = (prod.category || '').toLowerCase();
+    const fallbackImage = CATEGORY_IMAGE_MAP[catKey] || "/images/bangles_1.jpg";
+    const updatedImages = prod.images.map(img => {
+      if (typeof img === 'string' && img.includes('pexels.com')) {
+        return fallbackImage;
+      }
+      return img;
+    });
+    return { ...prod, images: updatedImages };
+  }
+  return prod;
+};
+
 // PRODUCTS API
 export const getProducts = async () => {
   if (isDemoMode()) {
-    return getLocalData('mani_products_v3', SEED_PRODUCTS);
+    return getLocalData('mani_products_v4', SEED_PRODUCTS).map(normalizeProduct);
   }
   try {
     const prodSnapshot = await getDocs(collection(db, 'products'));
-    return prodSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    return prodSnapshot.docs.map(doc => normalizeProduct({ id: doc.id, ...doc.data() }));
   } catch (err) {
     console.warn("Firestore fetch failed, falling back to local demo products.");
     setDemoMode(true);
-    return getLocalData('mani_products_v3', SEED_PRODUCTS);
+    return getLocalData('mani_products_v4', SEED_PRODUCTS).map(normalizeProduct);
   }
 };
 
 
 export const addProduct = async (productData) => {
   if (isDemoMode()) {
-    const products = getLocalData('mani_products_v3', SEED_PRODUCTS);
+    const products = getLocalData('mani_products_v4', SEED_PRODUCTS);
     const newProduct = {
       id: `local-prod-${Date.now()}`,
       ...productData,
       created_at: new Date().toISOString()
     };
     products.push(newProduct);
-    setLocalData('mani_products_v3', products);
+    setLocalData('mani_products_v4', products);
     return newProduct;
   }
   try {
@@ -717,11 +768,11 @@ export const addProduct = async (productData) => {
 
 export const updateProduct = async (id, updatedFields) => {
   if (isDemoMode() || id.startsWith('local-') || id.startsWith('seed-')) {
-    const products = getLocalData('mani_products_v3', SEED_PRODUCTS);
+    const products = getLocalData('mani_products_v4', SEED_PRODUCTS);
     const index = products.findIndex(p => p.id === id);
     if (index !== -1) {
       products[index] = { ...products[index], ...updatedFields };
-      setLocalData('mani_products_v3', products);
+      setLocalData('mani_products_v4', products);
     }
     return;
   }
@@ -736,9 +787,9 @@ export const updateProduct = async (id, updatedFields) => {
 
 export const deleteProduct = async (id) => {
   if (isDemoMode() || id.startsWith('local-') || id.startsWith('seed-')) {
-    const products = getLocalData('mani_products_v3', SEED_PRODUCTS);
+    const products = getLocalData('mani_products_v4', SEED_PRODUCTS);
     const updated = products.filter(p => p.id !== id);
-    setLocalData('mani_products_v3', updated);
+    setLocalData('mani_products_v4', updated);
     return;
   }
   try {
